@@ -1,0 +1,45 @@
+{
+  "name": "MettaMate - Movement for Ambedkarites",
+  "short_name": "MettaMate",
+  "description": "Empowering Global Ambedkarite Movement for personal and professional growth. Connect with Ambedkarites worldwide. Find life partners, mentors, events, jobs, and grow your network.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#FF7F00",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/FinalLogoMM.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["social", "lifestyle", "networking"],
+  "lang": "en-US",
+  "dir": "ltr"
+}
